@@ -291,6 +291,7 @@ Tools for developing custom n8n nodes and integrations.
 - [n8n Node Dev Tools](https://www.npmjs.com/package/@n8n/n8n-nodes-dev) - Development utilities and testing helpers.
 - [Workflow Testing](https://docs.n8n.io/hosting/environment-variables/test-webhooks/) - Test webhook and execution URLs.
 - [Debug Mode](https://docs.n8n.io/hosting/logging-monitoring/debugging/) - Enable detailed logging for troubleshooting.
+- [NeoMundi n8n metering demo](https://github.com/neomundi-io/neomundi-integrations/blob/2e8925903fe201c1363ab2c54d7d3ebaa397f499/integrations/n8n/DEMO.md) - Reproduce which token counts reach the metering node for three local Ollama call paths, with synthetic fixtures and remote measurement submission off.
 
 ### SDKs & Libraries
 
