@@ -116,6 +116,7 @@ Popular community-created nodes extending n8n's capabilities.
 - [Replicate](https://www.npmjs.com/package/n8n-nodes-replicate) - Run AI models in the cloud.
 - [Cohere](https://www.npmjs.com/package/n8n-nodes-cohere) - NLP and text generation models.
 - [HuggingFace](https://www.npmjs.com/package/n8n-nodes-huggingface) - Access to thousands of ML models.
+- [Seedance for n8n](https://github.com/AceDataCloud/SeedanceN8N) - Generates video from prompts or reference frames and looks up the same asynchronous video job through the metered Ace Data Cloud API.
 
 ### CRM & Sales
 
