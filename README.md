@@ -558,7 +558,8 @@ Additional tools to enhance your n8n experience.
 - [n8n-workflow-test](https://github.com/digital-boss/n8n-workflow-test) - Automated workflow testing.
 - [n8n-validator](https://github.com/digital-boss/n8n-validator) - Validate workflow configurations.
 - [n8n-linter](https://github.com/digital-boss/n8n-linter) - Lint workflows for best practices.
-
+- [n8n Workflow JSON Auditor](https://apify.com/hadj_studio/n8n-workflow-json-auditor) - Audits exported n8n workflow JSON files for security, credential leaks, error handling, and reliability issues.
+- 
 ### Monitoring & Observability
 
 - [n8n-prometheus-exporter](https://github.com/digital-boss/n8n-prometheus-exporter) - Export metrics to Prometheus.
